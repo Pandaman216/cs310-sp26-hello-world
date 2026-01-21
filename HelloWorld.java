@@ -18,4 +18,7 @@ public class HelloWorld {
         // Place holder for v2.0
     }
 
+    private void f3() {
+        // Place holder for v3.0
+    }
 }
